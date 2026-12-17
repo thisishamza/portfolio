@@ -1,5 +1,7 @@
 .hero {
   padding-block: clamp(2.75rem, 7vw, 5.5rem) clamp(3rem, 7vw, 6rem);
+  background: var(--bg);
+  scroll-margin-top: var(--nav-height);
 }
 
 .grid {
@@ -13,46 +15,59 @@
   min-width: 0;
 }
 
-.role {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  margin-bottom: 1rem;
-}
-
-.role::before {
-  content: '';
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 2px;
-  background: var(--accent-text);
-  flex: none;
-}
-
 .name {
-  font-size: clamp(1.8rem, 10.2vw, 3.5rem);
+  margin-bottom: 0.4rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
   font-weight: 700;
-  line-height: 1;
-  letter-spacing: -0.045em;
-  white-space: nowrap;
-  margin-bottom: 1.35rem;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--text);
 }
 
-.summary {
-  max-width: 36em;
+.who {
+  margin-bottom: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.headline {
+  margin-bottom: 1.35rem;
+  font-size: clamp(1.9rem, 8vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+.subline {
+  max-width: 44em;
   font-size: 1.0625rem;
   line-height: 1.65;
   color: var(--text);
 }
 
-.meta {
-  display: flex;
+.bio {
+  margin-top: 0.85rem;
+  color: var(--text-muted);
+}
+
+.pill {
+  display: inline-flex;
   align-items: center;
   gap: 0.55rem;
-  margin-top: 1.1rem;
+  margin-top: 1.35rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface);
   font-family: var(--font-mono);
   font-size: 0.8125rem;
-  color: var(--text-muted);
+  line-height: 1.4;
+  color: var(--text);
 }
 
 .dot {
@@ -71,19 +86,13 @@
   margin-top: 1.9rem;
 }
 
-@media (min-width: 600px) {
-  .name {
-    font-size: clamp(2.75rem, 8.6vw, 4.25rem);
-  }
-}
-
 @media (min-width: 980px) {
   .grid {
-    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
-    gap: clamp(2.5rem, 5vw, 4rem);
+    grid-template-columns: minmax(0, 0.98fr) minmax(0, 1.02fr);
+    gap: clamp(2.5rem, 4vw, 3.5rem);
   }
 
-  .name {
-    font-size: clamp(2.5rem, 5.3vw, 4.25rem);
+  .headline {
+    font-size: clamp(2.2rem, 3.8vw, 3.4rem);
   }
 }

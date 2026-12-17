@@ -13,6 +13,7 @@ const links = [
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState<string>('');
 
   useEffect(() => {
     if (!open) return;
@@ -22,6 +23,29 @@ export function Navbar() {
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [open]);
+
+  useEffect(() => {
+    if (typeof IntersectionObserver === 'undefined') return;
+    const sections = links
+      .map((link) => document.getElementById(link.href.slice(1)))
+      .filter((section): section is HTMLElement => section !== null);
+    if (sections.length === 0) return;
+
+    const visible = new Set<string>();
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) visible.add(entry.target.id);
+          else visible.delete(entry.target.id);
+        }
+        const current = links.find((link) => visible.has(link.href.slice(1)));
+        setActive(current ? current.href : '');
+      },
+      { rootMargin: '-80px 0px -55% 0px', threshold: 0 },
+    );
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <header className={styles.header}>
@@ -35,11 +59,19 @@ export function Navbar() {
 
         <div className={styles.actions}>
           <nav className={styles.desktopNav} aria-label="Primary">
-            {links.map((link) => (
-              <a key={link.href} href={link.href} className={styles.link}>
-                {link.label}
-              </a>
-            ))}
+            {links.map((link) => {
+              const isActive = active === link.href;
+              return (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  className={isActive ? `${styles.link} ${styles.linkActive}` : styles.link}
+                  aria-current={isActive ? 'location' : undefined}
+                >
+                  {link.label}
+                </a>
+              );
+            })}
           </nav>
           <ThemeToggle />
           <button
@@ -57,16 +89,20 @@ export function Navbar() {
 
       {open && (
         <nav id="mobile-menu" className={styles.mobileNav} aria-label="Mobile">
-          {links.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className={styles.mobileLink}
-              onClick={() => setOpen(false)}
-            >
-              {link.label}
-            </a>
-          ))}
+          {links.map((link) => {
+            const isActive = active === link.href;
+            return (
+              <a
+                key={link.href}
+                href={link.href}
+                className={isActive ? `${styles.mobileLink} ${styles.mobileLinkActive}` : styles.mobileLink}
+                aria-current={isActive ? 'location' : undefined}
+                onClick={() => setOpen(false)}
+              >
+                {link.label}
+              </a>
+            );
+          })}
         </nav>
       )}
     </header>

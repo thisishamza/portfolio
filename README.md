@@ -1,6 +1,6 @@
 # Muhammad Hamza — Portfolio
 
-Personal portfolio site for Muhammad Hamza, SDET / QA Automation Engineer.
+Personal portfolio site for Muhammad Hamza, Senior QA Automation Engineer.
 It uses a "test runner" look: mono labels, status rows and one accent colour.
 The site is dark by default and has a light theme toggle.
 
@@ -27,7 +27,7 @@ npm run lint     # run ESLint
 ```
 public/                  resume.pdf (download), favicon.svg
 src/
-  data/portfolio.ts      all site content: profile, stats, experience, projects, skills, certifications
+  data/portfolio.ts      all site content: profile, hero text, stats, experience, education, projects, testing steps, skills, certifications
   types/index.ts         shared TypeScript types
   styles/                design tokens and global styles
   hooks/                 useInView, useCountUp

@@ -5,10 +5,13 @@ import styles from './Certifications.module.css';
 
 export function Certifications() {
   return (
-    <section id="certifications" className="section" aria-labelledby="certifications-title">
+    <section
+      id="certifications"
+      className="section section-alt"
+      aria-labelledby="certifications-title"
+    >
       <div className="container">
         <div className="section-head">
-          <p className="eyebrow">06 / certifications</p>
           <h2 id="certifications-title" className="section-title">
             Certifications
           </h2>

@@ -3,11 +3,18 @@ export interface Profile {
   title: string;
   location: string;
   availability: string;
-  summary: string;
+  headline: string;
+  subline: string;
   email: string;
   github: string;
   linkedin: string;
+  medium: string;
   resumeUrl: string;
+}
+
+export interface About {
+  paragraph: string;
+  photo?: string;
 }
 
 export interface Experience {
@@ -17,7 +24,7 @@ export interface Experience {
   period: string;
   location: string;
   suite: string;
-  details: string[];
+  outcomes: string[];
 }
 
 export interface Education {
@@ -30,15 +37,22 @@ export interface Project {
   id: string;
   name: string;
   context: string;
+  summary: string;
+  metric: string;
   stack: string[];
 }
+
+export type SideProjectPreview = 'vocab' | 'lab' | 'clinic' | 'khata' | 'zamanat';
 
 export interface SideProject {
   id: string;
   name: string;
   description: string;
+  preview: SideProjectPreview;
+  previewImage?: string;
   stack: string[];
-  url: string;
+  url?: string;
+  highlights?: string[];
 }
 
 export interface Certification {
@@ -50,13 +64,23 @@ export interface Certification {
 export interface OtherProject {
   id: string;
   name: string;
-  area: string;
+}
+
+export interface PipelineStep {
+  id: string;
+  title: string;
+  caption: string;
+}
+
+export interface SkillItem {
+  name: string;
+  daily?: boolean;
 }
 
 export interface SkillGroup {
   id: string;
   title: string;
-  items: string[];
+  items: SkillItem[];
 }
 
 export interface Stat {

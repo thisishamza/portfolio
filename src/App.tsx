@@ -3,6 +3,7 @@ import { Hero } from './components/Hero/Hero';
 import { StatsStrip } from './components/StatsStrip/StatsStrip';
 import { ExperienceTimeline } from './components/ExperienceTimeline/ExperienceTimeline';
 import { FeaturedProjects } from './components/FeaturedProjects/FeaturedProjects';
+import { HowITest } from './components/HowITest/HowITest';
 import { SideProjects } from './components/SideProjects/SideProjects';
 import { OtherProjects } from './components/OtherProjects/OtherProjects';
 import { Skills } from './components/Skills/Skills';
@@ -21,6 +22,7 @@ export default function App() {
         <Hero />
         <StatsStrip />
         <ExperienceTimeline />
+        <HowITest />
         <FeaturedProjects />
         <SideProjects />
         <OtherProjects />

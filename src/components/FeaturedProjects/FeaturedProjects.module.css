@@ -12,8 +12,7 @@
   display: flex;
   flex-direction: column;
   height: 100%;
-  min-height: 230px;
-  padding: clamp(1.3rem, 3vw, 1.9rem);
+  padding: clamp(1.3rem, 3vw, 1.75rem);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   background: var(--surface);
@@ -25,37 +24,41 @@
   box-shadow: var(--shadow);
 }
 
-.top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.4rem;
-}
-
-.index {
+.context {
+  margin-bottom: 0.75rem;
   font-family: var(--font-mono);
   font-size: 0.8125rem;
-  letter-spacing: 0.08em;
-  color: var(--accent-text);
-}
-
-.context {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--text-muted);
-  text-align: right;
 }
 
 .name {
-  max-width: 20ch;
-  margin-bottom: 1.5rem;
-  font-size: clamp(1.35rem, 2.6vw, 1.7rem);
+  margin-bottom: 0.65rem;
+  font-size: clamp(1.3rem, 2.4vw, 1.55rem);
   font-weight: 600;
   line-height: 1.2;
   letter-spacing: -0.025em;
+}
+
+.summary {
+  margin-bottom: 1rem;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.metric {
+  align-self: flex-start;
+  margin-bottom: 1.15rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--accent-text);
 }
 
 .stack {
@@ -71,8 +74,26 @@
   border-radius: 5px;
   background: var(--bg);
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--text-muted);
+}
+
+.caseButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  align-self: flex-start;
+  margin-top: 1.1rem;
+  padding: 0.45rem 0;
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--accent-text);
+}
+
+.caseButton:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 @media (min-width: 760px) {

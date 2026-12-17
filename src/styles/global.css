@@ -88,6 +88,11 @@ p {
   scroll-margin-top: calc(var(--nav-height) + 0.5rem);
 }
 
+.section-alt {
+  background: var(--section-alt);
+  border-block: 1px solid var(--border);
+}
+
 .section-head {
   display: flex;
   flex-direction: column;
@@ -172,7 +177,7 @@ p {
   background: var(--accent);
   color: var(--accent-ink);
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   line-height: 1.4;

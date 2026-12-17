@@ -1,5 +1,5 @@
 import { Download, Mail } from 'lucide-react';
-import { profile } from '../../data/portfolio';
+import { about, profile } from '../../data/portfolio';
 import { TerminalCard } from '../TerminalCard/TerminalCard';
 import styles from './Hero.module.css';
 
@@ -8,14 +8,16 @@ export function Hero() {
     <section className={styles.hero} id="top" aria-labelledby="hero-title">
       <div className={`container ${styles.grid}`}>
         <div className={styles.copy}>
-          <p className={`eyebrow ${styles.role}`}>{profile.title}</p>
-          <h1 id="hero-title" className={styles.name}>
-            {profile.name}
+          <p className={styles.name}>{profile.name}</p>
+          <p className={styles.who}>{profile.title}</p>
+          <h1 id="hero-title" className={styles.headline}>
+            {profile.headline}
           </h1>
-          <p className={styles.summary}>{profile.summary}</p>
-          <p className={styles.meta}>
+          <p className={styles.subline}>{profile.subline}</p>
+          <p className={`${styles.subline} ${styles.bio}`}>{about.paragraph}</p>
+          <p className={styles.pill}>
             <span className={styles.dot} aria-hidden="true" />
-            Based in {profile.location}, {profile.availability}
+            {profile.availability}
           </p>
           <div className={styles.actions}>
             <a className="btn btn-primary" href={profile.resumeUrl} download>
