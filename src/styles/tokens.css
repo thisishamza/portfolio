@@ -1,0 +1,48 @@
+/* Design tokens: dark is the default, light overrides live on :root[data-theme='light']. */
+:root {
+  color-scheme: dark;
+
+  --bg: #0b0f0e;
+  --surface: #121816;
+  --surface-raised: #18211d;
+  --border: #26302c;
+  --border-strong: #3b4a43;
+  --text: #ededed;
+  --text-muted: #a8b1ad;
+  --accent: #b6ff3b;
+  --accent-ink: #0b0f0e;
+  --accent-text: #b6ff3b;
+  --accent-soft: rgba(182, 255, 59, 0.14);
+  --focus: #b6ff3b;
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+
+  --font-display: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 16px;
+  --content: 1160px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section-gap: clamp(3.5rem, 8vw, 6rem);
+  --nav-height: 64px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f4f5f0;
+  --surface: #ffffff;
+  --surface-raised: #ecefe7;
+  --border: #d3d9cf;
+  --border-strong: #a9b4a4;
+  --text: #0f1512;
+  --text-muted: #4b5850;
+  --accent: #b6ff3b;
+  --accent-ink: #0b0f0e;
+  --accent-text: #2c640e;
+  --accent-soft: rgba(110, 180, 20, 0.18);
+  --focus: #2c640e;
+  --shadow: 0 16px 36px rgba(15, 21, 18, 0.12);
+}

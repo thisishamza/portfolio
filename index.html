@@ -1,22 +1,26 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0f172a" />
+    <meta name="theme-color" content="#0b0f0e" />
     <meta
       name="description"
-      content="Muhammad Hamza — SDET and QA Automation Engineer with 5+ years building scalable test automation for web, API, and backend systems."
+      content="Portfolio of Muhammad Hamza, SDET and QA Automation Engineer with 6+ years in test automation, backend and full-stack work."
     />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
-
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme')
+          if (theme === 'light' || theme === 'dark') {
+            document.documentElement.setAttribute('data-theme', theme)
+          }
+        } catch (error) {
+          /* Keep the default dark theme when storage is blocked. */
+        }
+      })()
+    </script>
     <title>Muhammad Hamza — SDET / QA Automation Engineer</title>
   </head>
   <body>

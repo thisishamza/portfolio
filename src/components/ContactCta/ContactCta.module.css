@@ -1,0 +1,94 @@
+.panel {
+  position: relative;
+  padding: clamp(1.75rem, 5vw, 3.5rem);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.panel::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: var(--accent-text);
+}
+
+.eyebrow {
+  margin-bottom: 0.9rem;
+}
+
+.title {
+  font-size: clamp(1.9rem, 4.5vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.lead {
+  margin-top: 0.85rem;
+  max-width: 44ch;
+  font-size: 1.0625rem;
+  color: var(--text-muted);
+}
+
+.email {
+  display: inline-block;
+  margin-top: 1.4rem;
+  font-family: var(--font-mono);
+  font-size: clamp(0.9rem, 2.4vw, 1.15rem);
+  color: var(--accent-text);
+  border-bottom: 1px solid transparent;
+  overflow-wrap: anywhere;
+  transition: border-color 0.2s ease;
+}
+
+.email:hover {
+  border-color: var(--accent-text);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.divider {
+  width: 1px;
+  height: 1.75rem;
+  margin-inline: 0.25rem;
+  background: var(--border);
+}
+
+.iconLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.875rem;
+  height: 2.875rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  color: var(--text);
+  transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease);
+}
+
+.iconLink:hover {
+  border-color: var(--accent-text);
+  color: var(--accent-text);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 420px) {
+  .divider {
+    display: none;
+  }
+}

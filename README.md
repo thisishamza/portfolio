@@ -1,75 +1,46 @@
-# React + TypeScript + Vite
+# Muhammad Hamza — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio site for Muhammad Hamza, SDET / QA Automation Engineer.
+It uses a "test runner" look: mono labels, status rows and one accent colour.
+The site is dark by default and has a light theme toggle.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19 + TypeScript (strict), built with Vite
+- Plain CSS with design tokens (`src/styles/tokens.css`) and CSS Modules per component
+- `@fontsource` fonts: Space Grotesk and JetBrains Mono
+- `framer-motion` for reveal and hover motion (off when the user prefers reduced motion)
+- `lucide-react` for icons, plus inline SVG brand icons
 
-## React Compiler
+## Scripts
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm install
+npm run dev      # start the dev server
+npm run build    # type-check and build to dist/
+npm run preview  # serve the production build
+npm run lint     # run ESLint
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Structure
 
 ```
+public/                  resume.pdf (download), favicon.svg
+src/
+  data/portfolio.ts      all site content: profile, stats, experience, projects, skills, certifications
+  types/index.ts         shared TypeScript types
+  styles/                design tokens and global styles
+  hooks/                 useInView, useCountUp
+  components/            one folder per section, each with a CSS Module
+  App.tsx                page layout and section order
+```
+
+## Editing content
+
+All text and numbers live in `src/data/portfolio.ts`.
+To update the resume, replace `public/resume.pdf`. The download buttons link to `/resume.pdf`.
+The theme choice is saved in `localStorage` under the key `theme`.
+
+## Deploy
+
+`netlify.toml` is set up for Netlify: build command `npm run build`, publish folder `dist`.

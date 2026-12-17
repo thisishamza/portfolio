@@ -1,23 +1,34 @@
-import { Navbar } from "./components/layout/Navbar";
-import { Footer } from "./components/layout/Footer";
-import { Hero } from "./components/sections/Hero";
-import { About } from "./components/sections/About";
-import { Projects } from "./components/sections/Projects";
-import { Contact } from "./components/sections/Contact";
+import { Navbar } from './components/Navbar/Navbar';
+import { Hero } from './components/Hero/Hero';
+import { StatsStrip } from './components/StatsStrip/StatsStrip';
+import { ExperienceTimeline } from './components/ExperienceTimeline/ExperienceTimeline';
+import { FeaturedProjects } from './components/FeaturedProjects/FeaturedProjects';
+import { SideProjects } from './components/SideProjects/SideProjects';
+import { OtherProjects } from './components/OtherProjects/OtherProjects';
+import { Skills } from './components/Skills/Skills';
+import { Certifications } from './components/Certifications/Certifications';
+import { ContactCta } from './components/ContactCta/ContactCta';
+import { Footer } from './components/Footer/Footer';
 
-function App() {
+export default function App() {
   return (
-    <div className="relative min-h-screen">
+    <>
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
       <Navbar />
-      <main>
+      <main id="main">
         <Hero />
-        <About />
-        <Projects />
-        <Contact />
+        <StatsStrip />
+        <ExperienceTimeline />
+        <FeaturedProjects />
+        <SideProjects />
+        <OtherProjects />
+        <Skills />
+        <Certifications />
+        <ContactCta />
       </main>
       <Footer />
-    </div>
+    </>
   );
 }
-
-export default App;
