@@ -1,15 +1,24 @@
 <!doctype html>
 <html lang="en" data-theme="dark">
   <head>
+    <!--
+      SITE URL: https://muhammad-hamza.netlify.app/
+      Change this URL in these places when a custom domain is added:
+      canonical, og:url, og:image, twitter:image, JSON-LD "url".
+    -->
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0b0f0e" />
+    <meta name="theme-color" content="#f4f5f0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0f0e" media="(prefers-color-scheme: dark)" />
     <meta name="author" content="Muhammad Hamza" />
     <meta
       name="description"
       content="I make software harder to break. Portfolio of Muhammad Hamza, SDET and QA Automation Engineer with 6+ years across QA and backend engineering."
     />
+    <link rel="canonical" href="https://muhammad-hamza.netlify.app/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="Muhammad Hamza" />
@@ -18,12 +27,48 @@
       property="og:description"
       content="SDET with 6+ years across QA and backend engineering. At Thomson Reuters, I co-designed the Playwright framework that checks Reuters.com across 40+ countries."
     />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:url" content="https://muhammad-hamza.netlify.app/" />
+    <meta property="og:image" content="https://muhammad-hamza.netlify.app/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Muhammad Hamza, SDET and QA Automation Engineer: I make software harder to break."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Muhammad Hamza — I make software harder to break." />
     <meta
       name="twitter:description"
       content="SDET with 6+ years across QA and backend engineering. At Thomson Reuters, I co-designed the Playwright framework that checks Reuters.com across 40+ countries."
     />
+    <meta name="twitter:image" content="https://muhammad-hamza.netlify.app/og.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Muhammad Hamza, SDET and QA Automation Engineer: I make software harder to break."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Muhammad Hamza",
+        "jobTitle": "SDET / QA Automation Engineer",
+        "url": "https://muhammad-hamza.netlify.app/",
+        "email": "mh.muhammadhamza97@gmail.com",
+        "sameAs": [
+          "https://github.com/thisishamza",
+          "https://www.linkedin.com/in/muhammadhamza10",
+          "https://muhammadhamzaa.medium.com/"
+        ],
+        "knowsAbout": [
+          "Test automation",
+          "Playwright",
+          "Pytest",
+          "API testing",
+          "Accessibility testing",
+          "CI/CD"
+        ]
+      }
+    </script>
     <script>
       (function () {
         try {
@@ -40,6 +85,31 @@
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <div
+        style="max-width: 40rem; margin: 3rem auto; padding: 0 1.25rem; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; line-height: 1.6; color: #0f1512; background: #f4f5f0"
+      >
+        <h1 style="margin: 0 0 0.25rem; font-size: 1.5rem">Muhammad Hamza</h1>
+        <p style="margin: 0 0 0.75rem; font-weight: 600">SDET / QA Automation Engineer</p>
+        <p style="margin: 0 0 1rem">
+          SDET and QA Automation Engineer with 6+ years across QA and backend engineering, building
+          test automation that catches regressions before they reach users.
+        </p>
+        <p style="margin: 0 0 0.5rem">
+          Email:
+          <a style="color: #2c640e" href="mailto:mh.muhammadhamza97@gmail.com"
+            >mh.muhammadhamza97@gmail.com</a
+          >
+        </p>
+        <p style="margin: 0 0 0.5rem">
+          GitHub:
+          <a style="color: #2c640e" href="https://github.com/thisishamza">github.com/thisishamza</a>
+        </p>
+        <p style="margin: 0">
+          Résumé: <a style="color: #2c640e" href="/resume.pdf">Download PDF</a>
+        </p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

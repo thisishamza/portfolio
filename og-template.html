@@ -1,0 +1,184 @@
+<!doctype html>
+<!--
+  OG IMAGE TEMPLATE (1200x630). Not part of the Vite build.
+
+  How to make public/og.png:
+  1. Open this file in Chrome at 100% zoom.
+  2. Open DevTools > Toggle device toolbar.
+  3. Set the dimensions to 1200 x 630.
+  4. Take a screenshot of the viewport and save it as public/og.png.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>OG image template — Muhammad Hamza</title>
+    <style>
+      @font-face {
+        font-family: 'Space Grotesk';
+        font-weight: 600;
+        font-style: normal;
+        src: url('./node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-600-normal.woff2')
+          format('woff2');
+      }
+      @font-face {
+        font-family: 'Space Grotesk';
+        font-weight: 700;
+        font-style: normal;
+        src: url('./node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2')
+          format('woff2');
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-weight: 400;
+        font-style: normal;
+        src: url('./node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2')
+          format('woff2');
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-weight: 500;
+        font-style: normal;
+        src: url('./node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-500-normal.woff2')
+          format('woff2');
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+      }
+
+      body {
+        background: #0b0f0e;
+        color: #ededed;
+        font-family: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .canvas {
+        width: 1200px;
+        height: 630px;
+        padding: 64px 72px;
+        display: flex;
+        align-items: center;
+        gap: 64px;
+        background:
+          radial-gradient(circle at 12% 0%, rgba(182, 255, 59, 0.1), transparent 45%),
+          #0b0f0e;
+      }
+
+      .left {
+        flex: 1.15;
+        min-width: 0;
+      }
+
+      .eyebrow {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 22px;
+        font-weight: 500;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: #b6ff3b;
+        margin-bottom: 28px;
+      }
+
+      h1 {
+        font-size: 72px;
+        font-weight: 700;
+        line-height: 1.02;
+        letter-spacing: -0.03em;
+        color: #ededed;
+        margin-bottom: 28px;
+      }
+
+      .role {
+        font-size: 28px;
+        font-weight: 600;
+        color: #a8b1ad;
+      }
+
+      .terminal {
+        flex: 1;
+        min-width: 0;
+        background: #121816;
+        border: 1px solid #26302c;
+        border-radius: 16px;
+        padding: 24px 26px;
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 21px;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+      }
+
+      .bar {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding-bottom: 18px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #26302c;
+      }
+
+      .dot {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: #26302c;
+      }
+
+      .dot:first-child {
+        background: #b6ff3b;
+      }
+
+      .cmd {
+        color: #a8b1ad;
+        margin-bottom: 18px;
+      }
+
+      .line {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 12px;
+        color: #ededed;
+      }
+
+      .pass {
+        color: #b6ff3b;
+        font-weight: 500;
+      }
+
+      .all {
+        margin-top: 20px;
+        color: #b6ff3b;
+        font-weight: 500;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="canvas">
+      <div class="left">
+        <p class="eyebrow">Muhammad Hamza</p>
+        <h1>I make software harder to break.</h1>
+        <p class="role">SDET / QA Automation Engineer</p>
+      </div>
+      <div class="terminal">
+        <div class="bar">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <p class="cmd">$ pytest -m regression</p>
+        <p class="line"><span class="pass">PASS</span> auth.spec.ts</p>
+        <p class="line"><span class="pass">PASS</span> api.spec.ts</p>
+        <p class="line"><span class="pass">PASS</span> a11y.spec.ts</p>
+        <p class="all">all checks passed</p>
+      </div>
+    </div>
+  </body>
+</html>
