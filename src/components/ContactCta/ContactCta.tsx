@@ -58,7 +58,7 @@ export function ContactCta() {
               Let&rsquo;s talk testing.
             </h2>
             <p className={styles.lead}>
-              Based in {profile.location}. {profile.availability}. Send a message and I will reply.
+              Looking for remote SDET and QA Automation roles. Based in {profile.location}.
             </p>
 
             <div className={styles.emailRow}>

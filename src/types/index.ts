@@ -38,8 +38,10 @@ export interface Project {
   name: string;
   context: string;
   summary: string;
+  details: string;
   metric: string;
   stack: string[];
+  url?: string;
 }
 
 export type SideProjectPreview = 'vocab' | 'lab' | 'clinic' | 'khata' | 'zamanat';
@@ -49,10 +51,16 @@ export interface SideProject {
   name: string;
   description: string;
   preview: SideProjectPreview;
-  previewImage?: string;
+  screenshots?: string[];
   stack: string[];
   url?: string;
-  highlights?: string[];
+  featured?: boolean;
+}
+
+export interface EarlierProject {
+  id: string;
+  name: string;
+  summary: string;
 }
 
 export interface Certification {
@@ -64,6 +72,9 @@ export interface Certification {
 export interface OtherProject {
   id: string;
   name: string;
+  context?: string;
+  summary: string;
+  stack: string[];
 }
 
 export interface PipelineStep {
@@ -88,4 +99,18 @@ export interface Stat {
   value: number;
   suffix: string;
   label: string;
+  display?: string;
+}
+
+export interface Repo {
+  name: string;
+  url: string;
+  description: string;
+  tags: string[];
+}
+
+export interface Article {
+  title: string;
+  url: string;
+  source: string;
 }

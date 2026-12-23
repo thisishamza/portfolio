@@ -1,5 +1,5 @@
 import { Download, Mail } from 'lucide-react';
-import { about, profile } from '../../data/portfolio';
+import { profile } from '../../data/portfolio';
 import { TerminalCard } from '../TerminalCard/TerminalCard';
 import styles from './Hero.module.css';
 
@@ -14,7 +14,6 @@ export function Hero() {
             {profile.headline}
           </h1>
           <p className={styles.subline}>{profile.subline}</p>
-          <p className={`${styles.subline} ${styles.bio}`}>{about.paragraph}</p>
           <p className={styles.pill}>
             <span className={styles.dot} aria-hidden="true" />
             {profile.availability}

@@ -13,7 +13,7 @@ export function FeaturedProjects() {
   const closeModal = useCallback(() => setSelected(null), []);
 
   return (
-    <section id="projects" className="section section-alt" aria-labelledby="projects-title">
+    <section id="projects" className="section" aria-labelledby="projects-title">
       <div className="container">
         <div className="section-head">
           <h2 id="projects-title" className="section-title">

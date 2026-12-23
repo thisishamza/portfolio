@@ -1,16 +1,20 @@
 .pipeline {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  grid-auto-rows: 1fr;
   gap: 0.75rem;
 }
 
 .step {
   position: relative;
+  display: flex;
   min-width: 0;
 }
 
 .node {
   display: flex;
+  flex: 1;
   flex-direction: column;
   gap: 0.35rem;
   height: 100%;
@@ -35,12 +39,16 @@
 }
 
 .caption {
-  font-size: 0.9375rem;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-size: 1rem;
   line-height: 1.5;
   color: var(--text-muted);
 }
 
-/* Arrow connector: down on mobile, right on desktop. */
+/* Arrow connector: down on mobile, right on larger screens. */
 .step:not(:last-child)::after {
   content: '';
   position: absolute;
@@ -53,17 +61,52 @@
   transform: translate(-50%, -50%) rotate(45deg);
 }
 
-@media (min-width: 1020px) {
+.codeLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 1.4rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--accent-text);
+}
+
+.codeLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (min-width: 640px) {
   .pipeline {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 1.15rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
   }
 
-  .step:not(:last-child)::after {
+  .step::after {
     left: auto;
-    right: -0.825rem;
+    right: -0.75rem;
     top: 50%;
     bottom: auto;
     transform: translateY(-50%) rotate(-45deg);
+  }
+
+  .step:nth-child(2n)::after {
+    display: none;
+  }
+}
+
+@media (min-width: 1000px) {
+  .pipeline {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+
+  .step:nth-child(2n)::after {
+    display: block;
+  }
+
+  .step:nth-child(3n)::after {
+    display: none;
   }
 }

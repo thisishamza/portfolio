@@ -11,11 +11,12 @@ interface StatItemProps {
 
 function StatItem({ stat, start }: StatItemProps) {
   const count = useCountUp(stat.value, start);
+  const value = stat.display ?? count.toLocaleString('en-US');
 
   return (
     <div className={styles.item}>
       <p className={styles.value}>
-        {count}
+        {value}
         {stat.suffix && <span className={styles.suffix}>{stat.suffix}</span>}
       </p>
       <p className={styles.label}>{stat.label}</p>

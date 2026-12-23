@@ -91,6 +91,10 @@ export function CaseStudyModal({ project, onClose }: CaseStudyModalProps) {
             <p className={styles.metric}>{project.metric}</p>
           </section>
           <section className={styles.block}>
+            <h3 className={styles.label}>What I did</h3>
+            <p className={styles.body}>{project.details}</p>
+          </section>
+          <section className={styles.block}>
             <h3 className={styles.label}>Stack</h3>
             <ul className={styles.stack} aria-label={`Stack used for ${project.name}`}>
               {project.stack.map((item) => (
@@ -100,6 +104,17 @@ export function CaseStudyModal({ project, onClose }: CaseStudyModalProps) {
               ))}
             </ul>
           </section>
+          {project.url && (
+            <a
+              className={styles.link}
+              href={project.url}
+              target="_blank"
+              rel="noreferrer noopener"
+              aria-label={`Visit ${project.name} live site (opens in a new tab)`}
+            >
+              Visit live site
+            </a>
+          )}
         </div>
       </div>
     </div>,

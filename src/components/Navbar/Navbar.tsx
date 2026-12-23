@@ -5,8 +5,10 @@ import { ThemeToggle } from '../ThemeToggle/ThemeToggle';
 import styles from './Navbar.module.css';
 
 const links = [
+  { label: 'About', href: '#about' },
   { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects' },
+  { label: 'GitHub', href: '#github' },
   { label: 'Skills', href: '#skills' },
   { label: 'Contact', href: '#contact' },
 ];

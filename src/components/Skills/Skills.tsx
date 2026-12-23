@@ -4,7 +4,7 @@ import styles from './Skills.module.css';
 
 export function Skills() {
   return (
-    <section id="skills" className="section" aria-labelledby="skills-title">
+    <section id="skills" className="section section-alt" aria-labelledby="skills-title">
       <div className="container">
         <div className={`section-head ${styles.head}`}>
           <h2 id="skills-title" className="section-title">
