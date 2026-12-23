@@ -29,6 +29,18 @@
 .badge {
   flex: none;
   font-size: 0.8125rem;
+  animation: fadeIn 0.35s ease both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-2px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .output {
@@ -60,6 +72,10 @@
 }
 
 .foot {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: none;
   margin: 0;
   padding: 0.75rem 1.25rem;
   border-top: 1px solid var(--border);
@@ -67,6 +83,14 @@
   font-family: var(--font-mono);
   font-size: 0.8125rem;
   color: var(--text-muted);
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.footVisible {
+  opacity: 1;
+  transform: none;
 }
 
 @media (min-width: 980px) {

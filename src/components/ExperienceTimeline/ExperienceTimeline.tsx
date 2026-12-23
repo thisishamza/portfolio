@@ -1,5 +1,5 @@
-import { Check, GraduationCap } from 'lucide-react';
-import { education, experience } from '../../data/portfolio';
+import { Check } from 'lucide-react';
+import { experience } from '../../data/portfolio';
 import type { Experience } from '../../types';
 import { Reveal } from '../Reveal/Reveal';
 import styles from './ExperienceTimeline.module.css';
@@ -55,21 +55,6 @@ export function ExperienceTimeline() {
             </li>
           ))}
         </ol>
-
-        <Reveal className={styles.eduWrap}>
-          <h3 className={styles.eduHeading}>Education</h3>
-          <div className={styles.education}>
-            <span className={styles.eduIcon} aria-hidden="true">
-              <GraduationCap size={20} />
-            </span>
-            <div>
-              <p className={styles.degree}>{education.degree}</p>
-              <p className={styles.school}>
-                {education.institution}, {education.location}
-              </p>
-            </div>
-          </div>
-        </Reveal>
       </div>
     </section>
   );

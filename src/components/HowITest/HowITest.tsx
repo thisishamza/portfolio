@@ -4,7 +4,7 @@ import styles from './HowITest.module.css';
 
 export function HowITest() {
   return (
-    <section id="how-i-test" className="section" aria-labelledby="how-i-test-title">
+    <section id="how-i-test" className="section section-alt" aria-labelledby="how-i-test-title">
       <div className="container">
         <div className="section-head">
           <h2 id="how-i-test-title" className="section-title">
@@ -25,6 +25,10 @@ export function HowITest() {
             ))}
           </ol>
         </Reveal>
+
+        <a className={styles.codeLink} href="#github">
+          See it in code: On GitHub <span aria-hidden="true">↓</span>
+        </a>
       </div>
     </section>
   );

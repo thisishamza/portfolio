@@ -64,7 +64,7 @@
 
 .summary {
   margin-top: 0.6rem;
-  font-size: 0.9375rem;
+  font-size: 1rem;
   line-height: 1.55;
   color: var(--text-muted);
 }
@@ -123,4 +123,17 @@
   font-weight: 700;
   line-height: 1.4;
   color: var(--accent-text);
+}
+
+.link {
+  align-self: flex-start;
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--accent-text);
+}
+
+.link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }

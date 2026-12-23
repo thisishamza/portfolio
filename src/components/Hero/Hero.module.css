@@ -50,11 +50,6 @@
   color: var(--text);
 }
 
-.bio {
-  margin-top: 0.85rem;
-  color: var(--text-muted);
-}
-
 .pill {
   display: inline-flex;
   align-items: center;

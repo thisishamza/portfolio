@@ -42,9 +42,9 @@ export function TerminalCard() {
       </div>
       <pre className={styles.output} aria-hidden="true">
         {visible}
-        {!complete && <span className={styles.cursor} />}
+        <span className={styles.cursor} />
       </pre>
-      <p className={styles.foot} aria-hidden="true">
+      <p className={complete ? `${styles.foot} ${styles.footVisible}` : styles.foot} aria-hidden="true">
         exit code 0
       </p>
     </div>
